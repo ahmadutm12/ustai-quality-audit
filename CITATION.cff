@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived labels, please cite both the software and the paper."
+title: "ustai-quality-audit: replication package for an empirical audit of user-story quality prediction on UStAI"
+abstract: >-
+  Replication package for an empirical audit of automated user-story quality prediction on the UStAI
+  dataset. Contains the label audit, corrected label variants, source-grouped splits, classical
+  classifier experiments with nested tuning and cluster-bootstrap intervals, row-level predictions,
+  an LLM-annotator condition, and materials for a human validation study.
+type: software
+authors:
+  - family-names: Butt
+    given-names: Ayesha
+    affiliation: "University of Sargodha, Pakistan"
+  - family-names: Mustafa
+    given-names: Ahmad
+    affiliation: "International Islamic University Islamabad, Pakistan"
+  - family-names: Badshah
+    given-names: Afzal
+    affiliation: "University of Sargodha, Pakistan"
+  - family-names: Kamal
+    given-names: Shahid
+    affiliation: "Multimedia University, Malaysia"
+  - family-names: Alobaedy
+    given-names: Mustafa Muwafak
+    affiliation: "Multimedia University, Malaysia"
+version: 1.1.0
+date-released: "2026-12-02"
+license: MIT
+keywords:
+  - requirements engineering
+  - user stories
+  - Quality User Story framework
+  - label construction
+  - data leakage
+  - replication
+repository-code: "https://github.com/ORGANISATION/ustai-quality-audit"   # TODO: replace after creating the repository
+doi: "10.5281/zenodo.XXXXXXX"                                            # TODO: replace with the Zenodo concept DOI
+references:
+  - type: conference-paper
+    title: "Leveraging LLMs for User Stories in AI Systems: UStAI Dataset"
+    authors:
+      - {family-names: Yamani, given-names: Asma}
+      - {family-names: Baslyman, given-names: Malak}
+      - {family-names: Ahmed, given-names: Moataz}
+    year: 2025
+    doi: "10.1145/3727582.3728689"
+  - type: article
+    title: "Improving agile requirements: the Quality User Story framework and tool"
+    authors:
+      - {family-names: Lucassen, given-names: Garm}
+      - {family-names: Dalpiaz, given-names: Fabiano}
+      - {family-names: van der Werf, given-names: "Jan Martijn E. M."}
+      - {family-names: Brinkkemper, given-names: Sjaak}
+    year: 2016
+    doi: "10.1007/s00766-016-0250-x"
