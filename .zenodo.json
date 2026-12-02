@@ -1,0 +1,57 @@
+{
+  "title": "ustai-quality-audit: replication package for \"Label Construction and Source Leakage in Automated User-Story Quality Prediction: An Empirical Audit on UStAI\"",
+  "upload_type": "software",
+  "description": "<p>Replication package for an empirical audit of automated user-story quality prediction on the UStAI dataset (Yamani, Baslyman &amp; Ahmed, PROMISE 2025, doi:10.1145/3727582.3728689).</p><p>The package reproduces the label audit (the as-implemented thesis label L0 evaluates only two of eight intended Quality User Story criteria and assigns the best class to 173 stories whose criteria were never evaluated), builds corrected label variants (L0, L1T5, L1, L2, L1U, L1I and per-criterion targets L3), and evaluates classical text classifiers under a row-level split (S0) and three source-grouped splits (S1 grouped by source abstract, S2 leave-one-generator-out, S3 leave-domain-cluster-out) with nested tuning, cluster-bootstrap confidence intervals, McNemar and Wilcoxon tests and Holm correction.</p><p>Contents: analysis source (src/, scripts/, configs/), 18 unit tests, derived labels and split assignments, row-level out-of-fold predictions for every model, label, split, fold and seed, all result tables and figures, the methods change log, a data card, the large-language-model annotator condition with its per-item verdicts and provenance check, and the materials prepared for a human validation study that has not yet been run.</p><p>The UStAI data files are not redistributed; data/download.py fetches the pinned Hugging Face revision and verifies its SHA-256 checksum. Code is MIT-licensed; the upstream dataset is Apache-2.0.</p>",
+  "creators": [
+    {
+      "name": "Butt, Ayesha",
+      "affiliation": "University of Sargodha, Pakistan"
+    },
+    {
+      "name": "Mustafa, Ahmad",
+      "affiliation": "International Islamic University Islamabad, Pakistan"
+    },
+    {
+      "name": "Badshah, Afzal",
+      "affiliation": "University of Sargodha, Pakistan"
+    },
+    {
+      "name": "Kamal, Shahid",
+      "affiliation": "Multimedia University, Malaysia"
+    },
+    {
+      "name": "Alobaedy, Mustafa Muwafak",
+      "affiliation": "Multimedia University, Malaysia"
+    }
+  ],
+  "keywords": [
+    "requirements engineering",
+    "user stories",
+    "Quality User Story framework",
+    "label construction",
+    "data leakage",
+    "replication",
+    "empirical software engineering",
+    "UStAI",
+    "text classification"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "version": "1.1.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.1145/3727582.3728689",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00766-016-0250-x",
+      "relation": "cites",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "The large-language-model annotator condition is a model condition, not a human reference standard; see llm_annotator/PROVENANCE_CHECK.md. The transformer conditions of the pre-specified design were not run (CPU-only hardware); the scripts are included."
+}
