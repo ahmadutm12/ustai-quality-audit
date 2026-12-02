@@ -1,0 +1,31 @@
+ustai-quality-audit
+Copyright (c) 2026 Ayesha Butt, Ahmad Mustafa, Afzal Badshah, Shahid Kamal,
+Mustafa Muwafak Alobaedy.
+
+The source code, scripts, configuration files, derived tables and figures in
+this repository are released under the MIT licence (see LICENSE).
+
+THIRD-PARTY DATA
+----------------
+This work analyses the UStAI dataset:
+
+  Yamani A, Baslyman M, Ahmed M (2025) Leveraging LLMs for User Stories in AI
+  Systems: UStAI Dataset. In: Proceedings of the 21st International Conference
+  on Predictive Models and Data Analytics in Software Engineering (PROMISE 2025).
+  https://doi.org/10.1145/3727582.3728689
+
+The UStAI files are distributed by their authors under the Apache License 2.0,
+as declared on the Hugging Face dataset card for Asma/UStAI
+(https://www.apache.org/licenses/LICENSE-2.0). The dataset files themselves are
+NOT redistributed in this repository; data/download.py fetches the pinned
+revision from Hugging Face and verifies its SHA-256 checksum.
+
+Files under data/processed/ are derived from the UStAI annotations (label
+variants, split assignments and group identifiers). They are provided for
+reproducibility and remain subject to the terms of the Apache-2.0 licence of the
+upstream dataset; the code that generates them is MIT-licensed.
+
+The annotations in llm_annotator/ were produced by a large-language-model
+annotator, not by human experts. See llm_annotator/PROVENANCE_CHECK.md before
+reusing them: they are reported as a separate model condition and must not be
+treated as a human reference standard.

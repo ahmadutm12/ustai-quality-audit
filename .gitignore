@@ -1,0 +1,14 @@
+# raw dataset: fetched by data/download.py, not redistributed here
+data/raw/
+# caches and scratch
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+env/
+results/checkpoints_tmp/
+*.pt
+*.ckpt
+.DS_Store
+Thumbs.db

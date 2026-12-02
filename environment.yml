@@ -1,0 +1,19 @@
+name: ustai-nlp
+channels: [conda-forge]
+dependencies:
+  - python=3.11.18
+  - numpy=2.4.6
+  - pandas=2.3.3
+  - scipy=1.17.1
+  - scikit-learn=1.9.1
+  - matplotlib=3.11.2
+  - pyyaml=6.0.3
+  - statsmodels=0.15.0
+  - requests=2.34.2
+  - pytorch=2.14.1
+  - transformers=5.22.1
+  - sentence-transformers=6.2.0
+  - sentencepiece=0.2.1
+  - protobuf=7.35.1
+  - tabulate=0.10.0
+  - pytest=9.2.0
